@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: #f4f6f8;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.logo {
+    text-align: center;
+    color: #0a7cff;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+}
+
+.menu li {
+    padding: 12px;
+    margin: 5px 0;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.menu li:hover {
+    background: #e0e0e0;
+}
+
+.menu .active {
+    background: #dbeafe;
+    color: #0a7cff;
+    font-weight: bold;
+}
+
+.user {
+    text-align: center;
+    font-size: 14px;
+    color: gray;
+}

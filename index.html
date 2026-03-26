@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <img width="120" src="./assests/logo.6lrMPvRL.png" alt="SMIT Logo Image">
+    <h1>SMIT</h1>
+    <h2>Student Portal</h2>
+
+    <div class="tabs">
+        <button id="loginTab" class="active" onclick="showLogin()">Login</button>
+        <button id="createTab" onclick="showCreate()">Create Password</button>
+    </div>
+
+    <div id="loginSection" class="box">
+        <h3>Login</h3>
+        <p>Kindly provide the CNIC number and password.</p>
+
+        <input type="text" id="cnic" placeholder="Enter CNIC">
+        <input type="password" id="password" placeholder="Enter Password">
+
+        <button onclick="login()">LOGIN</button>
+        <p id="message"></p>
+    </div>
+
+    <div id="createSection" class="box" style="display: none;">
+        <h3>Create Password</h3>
+        <p>Enter your details below.</p>
+
+        <input type="text" id="username" placeholder="Enter Username or CNIC">
+        <input type="password" id="newPassword" placeholder="Enter Password">
+        <input type="date" id="dob">
+
+        <button onclick="createPassword()">CREATE PASSWORD</button>
+        <p id="createMessage"></p>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
